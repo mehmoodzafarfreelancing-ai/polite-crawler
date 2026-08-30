@@ -1,0 +1,18 @@
+{
+  "name": "polite-crawler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small crawler that does the boring-hard parts right: robots.txt, per-host rate limiting, backoff that honours Retry-After, an on-disk cache, and pagination.",
+  "scripts": {
+    "crawl": "tsx src/cli.ts",
+    "demo": "tsx src/cli.ts https://books.toscrape.com/ --max=40 --out=out/books.jsonl",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test \"src/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2"
+  }
+}
