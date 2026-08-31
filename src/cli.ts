@@ -53,7 +53,7 @@ console.log(`\n  crawling ${seed}\n`);
 // itself as a browser is telling the site owner it expects to be unwelcome.
 const USER_AGENT =
   process.env["CRAWLER_UA"] ??
-  "politebot/0.1 (+https://github.com/mehmoodzafarfreelancing-ai/polite-crawler)";
+  "politebot/0.1 (+https://github.com/mehmoodzafar/polite-crawler)";
 
 const stats = await crawl({
   seeds: [seed],
